@@ -14,7 +14,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=15&pause=1300&color=00BFFF&center=true&vCenter=true&width=640&lines=I+don%27t+trust+a+data+source+until+I%27ve+verified+it+live;Built+a+live+crypto+sentiment+index%2C+refreshed+every+3+minutes;Found+OpenSky%27s+East+Africa+coverage+was+a+dead+zone+%E2%86%92+went+global;Open+to+ML+Engineer+%2F+Data+Scientist+roles)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/freddy-nyanda-971233204/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00BFFF?style=flat-square&logo=github&logoColor=white)](https://nyandajr.github.io/portfolio_site/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00BFFF?style=flat-square&logo=github&logoColor=white)](https://nyandajr.github.io/)
 [![Email](https://img.shields.io/badge/ProtonMail-8B89CC?style=flat-square&logo=protonmail&logoColor=white)](mailto:freddynyanda@proton.me)
 
 </div>
