@@ -76,19 +76,12 @@ Live global aircraft tracking with modeled per-flight-phase CO2 estimates.
 🔴 [Live](https://nyandajr.github.io/global-flight-emissions-tracker)
 
 </td></tr>
-<tr><td width="50%" valign="top">
+<tr><td colspan="2">
 
 **📰 [East Africa News Sentiment](https://github.com/nyandajr/East_Africa_News_Sentiment)**
 Regional news sentiment via VADER, on a source mix verified per-country, not per-API-response-code.
 `Python` `NLP` `VADER`
 🔴 [Live](https://eastafricanewssentiment.streamlit.app)
-
-</td><td width="50%" valign="top">
-
-**🏆 [East Africa Dev Ledger](https://github.com/nyandajr/east-africa-dev-leaderboard-)**
-GitHub GraphQL-verified developer leaderboard for Tanzania, Kenya & Uganda — built after finding the incumbent leaderboard stale and gameable.
-`Python` `GitHub GraphQL`
-🔴 [Live](https://nyandajr.github.io/east-africa-dev-leaderboard-/)
 
 </td></tr>
 </table>
@@ -116,15 +109,12 @@ GitHub GraphQL-verified developer leaderboard for Tanzania, Kenya & Uganda — b
 
 <div align="center">
 
-[![committers.top rank](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnyandajr%2Feast-africa-dev-leaderboard-%2Fmain%2Fdocs%2Fcommitters_rank_badge.json&style=for-the-badge)](https://nyandajr.github.io/east-africa-dev-leaderboard-/)
 ![2026 Contributions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fnyandajr%3Fy%3D2026&query=%24.total.2026&style=for-the-badge&label=2026%20contributions&color=00bfff&labelColor=050b18&logo=github)
 ![Followers](https://img.shields.io/github/followers/nyandajr?style=for-the-badge&color=00bfff&labelColor=050b18&logo=github&label=followers)
 ![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fnyandajr&query=%24.public_repos&style=for-the-badge&label=repos&color=00bfff&labelColor=050b18&logo=github)
 ![Profile Views](https://komarev.com/ghpvc/?username=nyandajr&color=00bfff&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
-
-<sub>Committers.top rank pulled and republished automatically by <a href="https://github.com/nyandajr/east-africa-dev-leaderboard-">East Africa Dev Ledger</a>'s own 5-day refresh — ranked by public contributions only, same methodology as the source.</sub>
 
 <img src="https://raw.githubusercontent.com/nyandajr/nyandajr/main/divider.svg" width="100%" height="24" alt=""/>
 
